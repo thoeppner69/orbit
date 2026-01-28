@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>ORBIT – Decision Support Surveys</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="orbit-header">
+    <div class="orbit-logo">ORBIT</div>
+    <nav class="orbit-nav">
+      <button class="nav-btn" data-view="landing">Landing</button>
+      <button class="nav-btn" data-view="surveys">Umfragen</button>
+      <a href="admin.html" class="nav-btn nav-link">Admin</a>
+    </nav>
+  </header>
+
+  <main id="app">
+    <!-- Landing-View -->
+    <section id="view-landing" class="view active-view">
+      <div class="hero">
+        <h1>ORBIT – Framework für nachvollziehbare Toolbewertungen</h1>
+        <p>
+          ORBIT ist ein methodisches Rahmenwerk, das Organisationen hilft, IT‑Tools strukturiert,
+          reproduzierbar und ohne Produktempfehlung zu bewerten. Die Demo auf dieser Seite zeigt
+          ein Beispiel‑Werkzeug für Verschlüsselungstools.
+        </p>
+        <button id="go-to-surveys" class="primary-btn">
+          Prototyp starten
+        </button>
+      </div>
+
+      <section style="max-width: 900px; margin: 0 auto 32px auto;">
+        <h2 style="font-size:1.3rem; margin-bottom:8px;">Was ist das ORBIT‑Framework?</h2>
+        <p style="font-size:0.95rem; color:rgba(245,245,245,0.85); margin-bottom:10px;">
+          Das ORBIT‑Framework ist kein operatives Bewertungstool, sondern die methodische Referenz
+          für Evaluationswerkzeuge in einer Organisation. Es definiert Kriterien, Fragenstrukturen,
+          Scoring‑Mechanismen und Hard‑Fail‑Regeln, damit Bewertungen objektiv, nachvollziehbar
+          und reproduzierbar bleiben.
+        </p>
+        <p style="font-size:0.95rem; color:rgba(245,245,245,0.85);">
+          Die Bewertungslogik ist primär für Verschlüsselungslösungen entwickelt, kann aber auf
+          weitere Toolkategorien wie VPNs oder Passwortmanager übertragen werden.
+        </p>
+      </section>
+
+      <section style="max-width: 900px; margin: 0 auto 32px auto;">
+        <h2 style="font-size:1.3rem; margin-bottom:8px;">Rollen und Verantwortlichkeiten</h2>
+        <div class="card-grid">
+          <article class="topic-card">
+            <h3>Fachverantwortliche</h3>
+            <p>
+              Passen das Framework an regulatorische Vorgaben, interne Sicherheitsrichtlinien
+              und die technische Umgebung an. Sie geben Änderungen am Bewertungsmodell frei
+              und verantworten die strategische Weiterentwicklung – nicht die operative Nutzung.
+            </p>
+          </article>
+          <article class="topic-card">
+            <h3>Technische Umsetzung</h3>
+            <p>
+              Setzt das Framework in konkrete Werkzeuge um und übernimmt Bewertungslogik,
+              Scoring‑Regeln und Hard‑Fail‑Kriterien unverändert. Abweichungen von der Methodik
+              werden dokumentiert und nur nach Fachfreigabe umgesetzt.
+            </p>
+          </article>
+          <article class="topic-card">
+            <h3>Operative Anwender</h3>
+            <p>
+              Nutzen das fertige Evaluationswerkzeug, beantworten den Fragenkatalog und
+              erhalten eine strukturierte Einschätzung. Score und Hard‑Fail‑Hinweise
+              unterstützen die Entscheidungsfindung, ersetzen sie aber nicht.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section style="max-width: 900px; margin: 0 auto 32px auto;">
+        <h2 style="font-size:1.3rem; margin-bottom:8px;">Was das Werkzeug leistet – und was nicht</h2>
+        <ul style="font-size:0.95rem; color:rgba(245,245,245,0.85); padding-left:18px;">
+          <li style="margin-bottom:4px;">
+            Das Werkzeug liefert eine deskriptive Bewertung auf Basis des Frameworks, keine Produktempfehlung
+            und keine Freigabeentscheidung.
+          </li>
+          <li style="margin-bottom:4px;">
+            Ein Hard‑Fail zeigt an, dass definierte Mindestanforderungen nicht erfüllt werden;
+            ein niedriger Score weist auf Schwachstellen im Bewertungsmodell hin.
+          </li>
+          <li>
+            Ein hoher Score signalisiert, dass die Anforderungen im Modell weitgehend erfüllt sind –
+            die finale Entscheidung über den Einsatz liegt immer bei den Verantwortlichen der Organisation.
+          </li>
+        </ul>
+      </section>
+
+      <section style="max-width: 900px; margin: 0 auto 24px auto;">
+        <h2 style="font-size:1.1rem; margin-bottom:6px;">Was Sie in dieser Demo sehen</h2>
+        <p style="font-size:0.9rem; color:rgba(245,245,245,0.8); margin-bottom:6px;">
+          Auf der nächsten Seite testen Sie einen Prototypen für Verschlüsselungstools, der
+          exemplarisch auf dem ORBIT‑Framework basiert. Inhalte und Scorings dienen der
+          Illustration und ersetzen keine verbindliche Sicherheitsfreigabe oder Beratung.
+        </p>
+      </section>
+
+      <section style="max-width: 900px; margin: 0 auto 24px auto;">
+        <h2 style="font-size:1.1rem; margin-bottom:6px;">Wie dieses Demoset entstanden ist</h2>
+        <p style="font-size:0.9rem; color:rgba(245,245,245,0.85); margin-bottom:6px;">
+          Die Fragen zur Datei‑Verschlüsselung in dieser Demo wurden auf Basis des ORBIT‑Frameworks
+          und eines Architektur‑Leitfadens entwickelt. Beide Dokumente beschreiben die
+          Bewertungslogik, typische Fragestellungen und die zugehörigen Scoring‑Regeln.
+        </p>
+        <p style="font-size:0.9rem; color:rgba(245,245,245,0.85);">
+          Fachverantwortliche einer Organisation können diese Vorlagen als Ausgangspunkt nutzen,
+          um eigene Fragenkataloge, Antwortoptionen, Gewichtungen und Hard‑Fail‑Kriterien
+          zu definieren – etwa für Datei‑Verschlüsselung, VPN oder weitere Toolkategorien.
+        </p>
+      </section>
+
+      <section style="max-width: 900px; margin: 0 auto 12px auto;">
+        <h2 style="font-size:1.1rem; margin-bottom:6px;">Vom Framework zum Werkzeug für Mitarbeitende</h2>
+        <ul style="font-size:0.9rem; color:rgba(245,245,245,0.85); padding-left:18px;">
+          <li style="margin-bottom:4px;">
+            Fachverantwortliche und IT leiten aus Framework‑PDF und Architekturleitfaden
+            organisationsspezifische Fragen, Antwortmöglichkeiten und Punktzahlen ab.
+          </li>
+          <li style="margin-bottom:4px;">
+            Die angepassten Fragen werden als Rubriken (z.&nbsp;B. Verschlüsselung, VPN, Passwortmanager)
+            in ein Evaluationswerkzeug eingebaut und technisch umgesetzt.
+          </li>
+          <li style="margin-bottom:4px;">
+            Mitarbeitende nutzen dieses Werkzeug später im Alltag, um ein konkretes Tool
+            zu bewerten, wenn sie z.&nbsp;B. den Auftrag erhalten, „bitte verschlüsseln Sie diese Datei“.
+          </li>
+          <li>
+            Das Ergebnis zeigt, ob das gewählte Tool im Modell Mindestanforderungen verfehlt
+            (z.&nbsp;B. durch einen Hard‑Fail) oder die Kriterien weitgehend erfüllt – die Entscheidung
+            über erlaubte bzw. unerwünschte Tools liegt weiterhin bei der Sicherheitsorganisation.
+          </li>
+        </ul>
+      </section>
+    </section>
+
+    <!-- Umfragen-Übersicht -->
+    <section id="view-surveys" class="view">
+      <h2>Verfügbare Umfragen</h2>
+      <div class="card-grid">
+        <article class="topic-card">
+          <h3>Verschlüsselungstool</h3>
+          <p>Eruiere, ob ein Verschlüsselungstool wie VeraCrypt für deine Situation geeignet ist.</p>
+          <button id="start-encryption-survey" class="primary-btn">
+            Umfrage starten
+          </button>
+        </article>
+
+        <article class="topic-card topic-card-disabled">
+          <h3>VPN (Platzhalter)</h3>
+          <p>Noch nicht implementiert im Prototyp.</p>
+        </article>
+
+        <article class="topic-card topic-card-disabled">
+          <h3>Passwortmanager (Platzhalter)</h3>
+          <p>Noch nicht implementiert im Prototyp.</p>
+        </article>
+      </div>
+
+      <!-- Container für den ORBIT-Frageflow -->
+      <section id="orbit-survey-container" class="survey-container hidden">
+        <div id="orbit-card"></div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="orbit-footer">
+    <small>ORBIT Prototype – nur zur Veranschaulichung</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>ORBIT Admin – Prototype</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="orbit-header">
+    <div class="orbit-logo">ORBIT ADMIN</div>
+    <nav class="orbit-nav">
+      <a href="index.html" class="nav-btn nav-link">Zur Landingpage</a>
+    </nav>
+  </header>
+
+  <main id="admin-app">
+    <section class="view active-view">
+      <h1 style="margin-bottom:12px;">Admin-Panel (Prototyp)</h1>
+      <p style="font-size:0.9rem; color:rgba(245,245,245,0.8); margin-bottom:16px;">
+        Hier können Themen, Levels und Fragen eingesehen und als JSON exportiert werden.
+        Änderungen werden nur im Browser gehalten.
+      </p>
+
+      <div class="card-grid">
+        <article class="topic-card">
+          <h3>encryption</h3>
+          <p>Verschlüsselungstool-Umfrage (einziger aktiver Fragebogen in diesem Prototyp).</p>
+          <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:8px;">
+            <button class="primary-btn admin-load-btn" data-topic="encryption" data-level="1">Level 1 laden</button>
+            <button class="primary-btn admin-load-btn" data-topic="encryption" data-level="2">Level 2 laden</button>
+            <button class="primary-btn admin-load-btn" data-topic="encryption" data-level="3">Level 3 laden</button>
+          </div>
+        </article>
+      </div>
+
+      <section id="admin-detail" class="survey-container hidden">
+        <div id="admin-card" class="topic-card">
+          <h2 id="admin-title" style="margin-bottom:10px;"></h2>
+
+          <!-- Visueller Formular-Editor -->
+          <div id="admin-form-view"></div>
+
+          <!-- JSON-Ansicht (readonly) -->
+          <pre id="admin-json-view" style="background:#020617; padding:10px; border-radius:8px; font-size:0.8rem; overflow:auto;"></pre>
+
+          <div style="margin-top:10px; display:flex; gap:8px; flex-wrap:wrap;">
+            <button id="admin-download-json" class="primary-btn">JSON exportieren</button>
+            <button id="admin-toggle-raw" class="primary-btn">Editierbar machen (Textarea)</button>
+          </div>
+
+          <!-- Roh-JSON-Textarea -->
+          <textarea id="admin-textarea" style="margin-top:10px; width:100%; min-height:160px; font-size:0.8rem; display:none;"></textarea>
+        </div>
+      </section>
+
+      <!-- Neues Panel: Vergangene Sessions -->
+      <section class="survey-container" style="margin-top:24px;">
+        <div class="topic-card">
+          <div style="display:flex; justify-content:space-between; align-items:baseline; gap:8px;">
+            <div>
+              <h2 style="font-size:1.05rem; margin-bottom:4px;">Vergangene Sessions (Demo)</h2>
+              <p style="font-size:0.85rem; color:rgba(245,245,245,0.8);">
+                Zeigt beispielhaft, wie ausgefüllte Umfragen protokolliert werden könnten
+                (Benutzer, Tool, Score, Hard‑Fail, Zeitpunkt).
+              </p>
+            </div>
+            <button id="admin-show-sessions" class="primary-btn">
+              Vergangene Sessions anzeigen
+            </button>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="orbit-footer">
+    <small>ORBIT Admin Prototype – keine echte Persistenz</small>
+  </footer>
+
+  <!-- Overlay für Session-Liste -->
+  <div id="admin-session-overlay" class="orbit-overlay hidden">
+    <div class="orbit-overlay-backdrop"></div>
+    <div class="orbit-overlay-card" style="max-width: 960px;">
+      <div class="orbit-overlay-header">
+        <div>
+          <div class="orbit-overlay-kicker">Admin · Demo</div>
+          <h2 class="orbit-overlay-title">Vergangene Sessions</h2>
+        </div>
+        <button class="primary-btn admin-session-close">Schliessen</button>
+      </div>
+
+      <p class="orbit-overlay-description">
+        Die folgenden Einträge zeigen simulierte Sessions: Name der Person, bewertetes Tool,
+        Score, Hard‑Fail und Zeitpunkt. Über „Mehr anzeigen“ lassen sich beispielhafte Antworten
+        pro Session einblenden.
+      </p>
+
+      <div id="admin-session-list" style="margin-top:8px;"></div>
+
+      <div class="orbit-overlay-footer">
+        <button class="primary-btn admin-session-close">Schliessen</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

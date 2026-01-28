@@ -1,0 +1,138 @@
+[
+    {
+      "id": "L3-01",
+      "text": "Verwendet das Tool ein modernes AEAD-Verfahren?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L3-02",
+      "text": "Ist der Zufallszahlengenerator (CSPRNG) dokumentiert und kryptographisch sicher?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L3-03",
+      "text": "Werden Schlüssel aus Passwörtern mittels einer modernen KDF abgeleitet?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L3-04",
+      "text": "Unterstützt das Tool ein sicheres Key-Separation-Modell?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L3-05",
+      "text": "Implementiert das Tool Schutz vor Wiederverwendung von Nonces/IVs?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L3-06",
+      "text": "Werden Schlüssel nach Gebrauch sicher aus dem Speicher gelöscht (Zeroization)?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L3-07",
+      "text": "Werden kryptografische Operationen gegen Timing-Angriffe gehärtet?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L3-08",
+      "text": "Gibt es nachweisbare Supply-Chain-Integrität (Signaturen, reproducible builds, SBOM)?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L3-09",
+      "text": "Ist der kryptografische Code öffentlich einsehbar oder extern auditiert?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L3-10",
+      "text": "Existiert ein dokumentiertes Verfahren zur sicheren Schlüsselrotation?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L3-11",
+      "text": "Wird die Datenintegrität durch AEAD garantiert oder durch separaten MAC?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L3-12",
+      "text": "Unterstützt das Tool interoperable File-Containerformate?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L3-13",
+      "text": "Werden Fehler und Exceptions so behandelt, dass keine sensitiven Daten geleakt werden?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L3-14",
+      "text": "Beinhaltet der Build-Prozess Hardening (ASLR, DEP, PIE, Stack-Canaries)?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L3-15",
+      "text": "Unterstützt das Tool sichere Einbindung externer Schlüsselquellen (HSM, KMS, TPM)?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 2 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    }
+  ]
+  

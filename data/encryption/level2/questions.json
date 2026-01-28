@@ -1,0 +1,273 @@
+[
+    {
+      "id": "L2-01",
+      "text": "Wird das Tool lokal auf dem eigenen Computer installiert und werden die Dateien direkt auf diesem Computer verschlüsselt, ohne dass sie oder Schlüssel ins Internet übertragen werden?",
+      "answers": [
+        { "value": "yes", "label": "Ja / lokal / kontrolliert", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein / ungeklärt", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-02",
+      "text": "Unterstützt das Tool bestehende PGP-Schlüssel oder das Zusammenarbeiten mit anderen Nutzern/Partnern?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-03",
+      "text": "Wird eines der folgenden Schlüssel- oder Containerformate unterstützt (z. B. PEM, PKCS#12, GPG)?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-04",
+      "text": "Wo erfolgt die Verschlüsselung der Dateien hauptsächlich – lokal auf dem Gerät oder auf externen Servern?",
+      "answers": [
+        { "value": "yes", "label": "Überwiegend lokal / kontrolliert", "points": 3 },
+        { "value": "dont_know", "label": "Gemischt / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Überwiegend extern / unklar", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-05",
+      "text": "Bietet das Tool Funktionen zur sicheren Schlüsselrotation oder zur Wiederherstellung verlorener Schlüssel (Key Recovery)?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-06",
+      "text": "Unterstützt das Tool KMS- oder HSM-Anbindungen (z. B. AWS KMS, Azure Key Vault)?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-07",
+      "text": "Erkennt das Tool, wenn verschlüsselte Dateien manipuliert wurden (Integritätsschutz)?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-08",
+      "text": "Unterstützt das Tool mehrere Betriebssysteme oder mobile Plattformen?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-09",
+      "text": "Kann das Tool über eine grafische Oberfläche bedient werden oder nur über die Kommandozeile?",
+      "answers": [
+        { "value": "yes", "label": "GUI vorhanden", "points": 3 },
+        { "value": "dont_know", "label": "Beides / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nur CLI", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-10",
+      "text": "Ist das Tool quelloffen oder wird der Code regelmässig geprüft?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-11",
+      "text": "Wird das Tool aktiv weiterentwickelt und gewartet?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-12",
+      "text": "Gibt es dokumentierte Schnittstellen oder APIs zur Integration?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-13",
+      "text": "Werden Metadaten (z. B. Dateinamen) mitverschlüsselt?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-14",
+      "text": "Können Passwörter oder Schlüssel selbst verwaltet werden?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-15",
+      "text": "Gibt es eine Dokumentation zu Backup und Wiederherstellung?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-16",
+      "text": "Unterstützt das Tool Audit-Funktionen oder Ereignisprotokolle (Logs)?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-17",
+      "text": "Gibt es Mechanismen zur Erkennung von Fehlversuchen oder Angriffen?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-18",
+      "text": "Ist der Hersteller oder Betreiber in einem Land mit starker Datenschutzgesetzgebung ansässig?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-19",
+      "text": "Gibt es eine Anleitung für die sichere Nutzung?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-20",
+      "text": "Unterstützt das Tool Zwei-Faktor-Authentifizierung (2FA/MFA)?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-21",
+      "text": "Gibt es eine Möglichkeit, Schlüssel mit anderen zu teilen (Key Sharing)?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-22",
+      "text": "Unterstützt das Tool Verschlüsselung grosser Dateien (z. B. > 5 GB)?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-23",
+      "text": "Kann das Tool in bestehende Unternehmenssysteme eingebunden werden (z. B. Azure AD)?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-24",
+      "text": "Sind die Verschlüsselungsalgorithmen dokumentiert (z. B. AES-256)?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-25",
+      "text": "Werden Updates automatisch oder manuell installiert?",
+      "answers": [
+        { "value": "yes", "label": "Automatisch / klar geregelt", "points": 3 },
+        { "value": "dont_know", "label": "Gemischt / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Unklar / keine Updates", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-26",
+      "text": "Gibt es Sicherheitsbewertungen oder Zertifizierungen (z. B. ISO, BSI)?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-27",
+      "text": "Werden Passwörter im Klartext irgendwo gespeichert?",
+      "answers": [
+        { "value": "yes", "label": "Ja (kritisch)", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-28",
+      "text": "Kann das Tool ohne Administratorrechte genutzt werden?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-29",
+      "text": "Ist klar definiert, wer im Unternehmen Zugriff auf verschlüsselte Daten hat?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    },
+    {
+      "id": "L2-30",
+      "text": "Gibt es einen Notfallprozess für verlorene Schlüssel oder Passwörter?",
+      "answers": [
+        { "value": "yes", "label": "Ja", "points": 3 },
+        { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+        { "value": "no", "label": "Nein", "points": 0 }
+      ]
+    }
+  ]
+  

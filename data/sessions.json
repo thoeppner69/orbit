@@ -1,0 +1,166 @@
+[
+    {
+      "id": "DEMO-7f23-aa11",
+      "user": "anna.meier",
+      "topic": "Verschlüsselungstool",
+      "level": 1,
+      "score": 2.94,
+      "hardFail": false,
+      "datetime": "2026-01-09 08:17",
+      "answers": [
+        { "questionId": "L1-01", "value": "yes" },
+        { "questionId": "L1-02", "value": "yes" },
+        { "questionId": "L1-03", "value": "dont_know" }
+      ]
+    },
+    {
+      "id": "DEMO-9c51-b7d2",
+      "user": "marco.frei",
+      "topic": "Verschlüsselungstool",
+      "level": 1,
+      "score": 1.81,
+      "hardFail": false,
+      "datetime": "2026-01-09 09:42",
+      "answers": [
+        { "questionId": "L1-01", "value": "dont_know" },
+        { "questionId": "L1-02", "value": "no" },
+        { "questionId": "L1-03", "value": "yes" }
+      ]
+    },
+    {
+      "id": "DEMO-1a9e-c304",
+      "user": "selina.huber",
+      "topic": "Verschlüsselungstool",
+      "level": 2,
+      "score": 2.71,
+      "hardFail": false,
+      "datetime": "2026-01-09 10:05",
+      "answers": [
+        { "questionId": "L2-01", "value": "yes" },
+        { "questionId": "L2-04", "value": "yes" }
+      ]
+    },
+    {
+      "id": "DEMO-5bd7-e118",
+      "user": "denis.keller",
+      "topic": "Verschlüsselungstool",
+      "level": 2,
+      "score": null,
+      "hardFail": true,
+      "datetime": "2026-01-09 11:23",
+      "answers": [
+        { "questionId": "L2-27", "value": "yes" }
+      ]
+    },
+    {
+      "id": "DEMO-c412-f0aa",
+      "user": "julia.marti",
+      "topic": "Verschlüsselungstool",
+      "level": 1,
+      "score": 3.0,
+      "hardFail": false,
+      "datetime": "2026-01-09 13:02",
+      "answers": [
+        { "questionId": "L1-01", "value": "yes" },
+        { "questionId": "L1-02", "value": "yes" }
+      ]
+    },
+    {
+      "id": "DEMO-8ef0-09b3",
+      "user": "lukas.stein",
+      "topic": "Verschlüsselungstool",
+      "level": 3,
+      "score": 1.96,
+      "hardFail": false,
+      "datetime": "2026-01-09 13:47",
+      "answers": [
+        { "questionId": "L3-01", "value": "dont_know" },
+        { "questionId": "L3-03", "value": "no" }
+      ]
+    },
+    {
+      "id": "DEMO-a2d9-73c0",
+      "user": "sara.moser",
+      "topic": "Verschlüsselungstool",
+      "level": 1,
+      "score": 2.38,
+      "hardFail": false,
+      "datetime": "2026-01-09 14:15",
+      "answers": [
+        { "questionId": "L1-06", "value": "yes" }
+      ]
+    },
+    {
+      "id": "DEMO-d7aa-1f92",
+      "user": "daniel.roth",
+      "topic": "Verschlüsselungstool",
+      "level": 2,
+      "score": 1.44,
+      "hardFail": false,
+      "datetime": "2026-01-09 15:02",
+      "answers": [
+        { "questionId": "L2-24", "value": "dont_know" }
+      ]
+    },
+    {
+      "id": "DEMO-3c88-90de",
+      "user": "laura.baumgartner",
+      "topic": "Verschlüsselungstool",
+      "level": 1,
+      "score": null,
+      "hardFail": true,
+      "datetime": "2026-01-09 15:39",
+      "answers": [
+        { "questionId": "L1-11", "value": "no" }
+      ]
+    },
+    {
+      "id": "DEMO-f119-2240",
+      "user": "nina.schmid",
+      "topic": "Verschlüsselungstool",
+      "level": 3,
+      "score": 2.62,
+      "hardFail": false,
+      "datetime": "2026-01-09 16:11",
+      "answers": [
+        { "questionId": "L3-01", "value": "yes" }
+      ]
+    },
+    {
+      "id": "DEMO-b003-7a55",
+      "user": "patrik.brunner",
+      "topic": "Verschlüsselungstool",
+      "level": 2,
+      "score": 2.21,
+      "hardFail": false,
+      "datetime": "2026-01-09 16:37",
+      "answers": [
+        { "questionId": "L2-16", "value": "yes" }
+      ]
+    },
+    {
+      "id": "DEMO-41e7-c9ab",
+      "user": "yasmin.kunz",
+      "topic": "Verschlüsselungstool",
+      "level": 1,
+      "score": 1.62,
+      "hardFail": false,
+      "datetime": "2026-01-09 17:05",
+      "answers": [
+        { "questionId": "L1-09", "value": "no" }
+      ]
+    },
+    {
+      "id": "DEMO-e6c2-5d01",
+      "user": "tom.keller",
+      "topic": "Verschlüsselungstool",
+      "level": 3,
+      "score": 2.88,
+      "hardFail": false,
+      "datetime": "2026-01-09 17:32",
+      "answers": [
+        { "questionId": "L3-10", "value": "yes" }
+      ]
+    }
+  ]
+  

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "L1-01",
+    "text": "Werden Dateien oder gesamte Dateisysteme durch das Tool verschlüsselt?",
+    "description": "Worum geht es? Diese Frage soll klären, ob das Tool wirklich verschlüsselt oder nur einen einfachen Passwortschutz anbietet. Wo finde ich das? Prüfen Sie in der Herstellerdokumentation oder auf der Produktseite nach Begriffen wie „Verschlüsselung“, „Encryption“, „AES“ oder „Ende-zu-Ende-Verschlüsselung“. Achten Sie darauf, ob nur „Passwortschutz“, „Schutz vor unbefugtem Öffnen“ oder „PDF-Passwort“ erwähnt wird – das ist oft keine echte Verschlüsselung.",
+    "answers": [
+      { "value": "yes", "label": "Ja", "points": 3 },
+      { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+      { "value": "no", "label": "Nein", "points": 0 }
+    ]
+  },
+  {
+    "id": "L1-02",
+    "text": "Erfolgt die Verschlüsselung direkt auf Ihrem lokal auf dem Computer (nicht in der Cloud)?",
+    "description": "Worum geht es? Hier wird geprüft, ob die eigentliche Verschlüsselung direkt auf Ihrem Gerät passiert oder zuerst Daten unverschlüsselt in die Cloud geladen werden. Wo finde ich das? Suchen Sie in Handbuch, FAQ oder Sicherheitsabschnitt nach Formulierungen wie „clientseitige Verschlüsselung“, „lokale Verarbeitung“, „Zero-Knowledge“ oder „on your device“. Seien Sie aufmerksam bei Hinweisen wie „Daten werden auf unseren Servern verschlüsselt“ oder „Verschlüsselung in der Cloud“.",
+    "answers": [
+      { "value": "yes", "label": "Ja", "points": 3 },
+      { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+      { "value": "no", "label": "Nein", "points": 0 }
+    ]
+  },
+  {
+    "id": "L1-03",
+    "text": "Können Sie die verschlüsselten Dateien ohne Internet wieder öffnen?",
+    "description": "Worum geht es? Diese Frage prüft, ob Sie Ihre verschlüsselten Dateien auch ohne Internetverbindung wieder öffnen können oder ob das Tool von einem Online-Dienst abhängt. Wo finde ich das? Testen Sie es idealerweise selbst im Flugmodus oder lesen Sie in der Dokumentation nach Begriffen wie „Offline-Nutzung“, „kein Internet erforderlich“ oder „lokale Entschlüsselung“. Hinweise wie „erfordert Anmeldung am Online-Konto“ oder „Cloud-Verbindung nötig“ zeigen eine Abhängigkeit vom Internet.",
+    "answers": [
+      { "value": "yes", "label": "Ja", "points": 3 },
+      { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+      { "value": "no", "label": "Nein", "points": 0 }
+    ]
+  },
+  {
+    "id": "L1-04",
+    "text": "Enthält jede Datei ein eigenes Passwort oder einen eigenen Schutz-Schlüssel?",
+    "description": "Worum geht es? Es wird geprüft, ob jede Datei nur mit einem eigenen, separaten Passwort abgesichert ist oder ob ein gemeinsamer Schlüssel oder Account verwendet wird. Wo finde ich das? Suchen Sie in Einstellungen oder Anleitung nach Begriffen wie „Master-Passwort“, „Hauptschlüssel“, „Schlüsselbund“ oder „gemeinsamer Container“. Viele einzelne, unterschiedliche Passwörter pro Datei können im Alltag unsicher und schwer verwaltbar sein.",
+    "answers": [
+      { "value": "yes", "label": "Ja", "points": 3 },
+      { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+      { "value": "no", "label": "Nein", "points": 0, "isHardFail": true }
+    ]
+  },
+  {
+    "id": "L1-05",
+    "text": "Können Sie das Passwort oder den Schlüssel selbst festlegen?",
+    "description": "Worum geht es? Diese Frage klärt, ob Sie das Passwort oder den Schlüssel selbst festlegen und kontrollieren können. Wo finde ich das? Prüfen Sie die Einrichtungsschritte und Kontoeinstellungen auf Hinweise wie „eigenes Passwort wählen“, „Schlüssel exportieren/importieren“ oder „Passphrase definieren“. Formulierungen wie „Passwort wird automatisch vergeben“ oder „Schlüssel wird nur vom Anbieter verwaltet“ deuten auf eingeschränkte Kontrolle hin.",
+    "answers": [
+      { "value": "yes", "label": "Ja", "points": 3 },
+      { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+      { "value": "no", "label": "Nein", "points": 0 }
+    ]
+  },
+  {
+    "id": "L1-06",
+    "text": "Werden im Tool Hinweise zum sicheren Passwort angezeigt (z. B. Mindestlänge)?",
+    "description": "Worum geht es? Hier wird geschaut, ob das Tool Sie bei der Wahl eines sicheren Passworts unterstützt. Wo finde ich das? Achten Sie beim Erstellen eines Passworts auf Meldungen wie „mindestens 12 Zeichen“, „Gross-/Kleinbuchstaben, Zahlen und Sonderzeichen“, „Passwortstärke: schwach/mittel/stark“ oder farbige Balken zur Stärkeanzeige. Wenn nur „Passwort eingeben“ ohne weitere Hinweise erscheint, bietet das Tool wenig Unterstützung.",
+    "answers": [
+      { "value": "yes", "label": "Ja", "points": 3 },
+      { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+      { "value": "no", "label": "Nein", "points": 0 }
+    ]
+  },
+  {
+    "id": "L1-07",
+    "text": "Zeigt/Warnt das Tool an, wenn eine Datei verändert oder manipuliert wurde?",
+    "description": "Worum geht es? Diese Frage prüft, ob das Tool erkennt, wenn eine verschlüsselte Datei verändert oder manipuliert wurde. Wo finde ich das? Suchen Sie in der Beschreibung oder im Handbuch nach Begriffen wie „Integrität“, „Manipulationserkennung“, „Prüfsumme“, „Hash“ oder „Integritätsschutz“. Hinweise wie „Datei wurde beschädigt“ oder „Integritätsprüfung fehlgeschlagen“ beim Öffnen zeigen, dass solche Kontrollen vorhanden sind.",
+    "answers": [
+      { "value": "yes", "label": "Ja", "points": 3 },
+      { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+      { "value": "no", "label": "Nein", "points": 0 }
+    ]
+  },
+  {
+    "id": "L1-08",
+    "text": "Kann sich das Tool mit anderen Programmen oder Geräten (geschützte) Dateien austauschen?",
+    "description": "Worum geht es? Es wird geprüft, ob das Tool verschlüsselte Dateien mit anderen Programmen oder Geräten austauschen kann. Wo finde ich das? Schauen Sie in der Produktbeschreibung oder im Hilfe-Bereich nach Stichworten wie „Export/Import“, „Kompatibel mit …“, „Dateiformat“, „Integration“ oder „platt­form­übergreifend“. Achten Sie auf Hinweise, ob Dateien z.B. auch unter Windows, macOS oder auf dem Smartphone geöffnet werden können.",
+    "answers": [
+      { "value": "yes", "label": "Ja", "points": 3 },
+      { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+      { "value": "no", "label": "Nein", "points": 0 }
+    ]
+  },
+  {
+    "id": "L1-09",
+    "text": "Gibt es für das Tool eine verständliche Anleitung oder Hilfe-Seite?",
+    "description": "Worum geht es? Diese Frage bewertet, ob es eine verständliche Anleitung oder Hilfe-Seite gibt, die den Einstieg erleichtert. Wo finde ich das? Prüfen Sie Startbildschirm, Menü oder Website nach Bereichen wie „Hilfe“, „Support“, „Dokumentation“, „Getting Started“ oder „Benutzerhandbuch“. Achten Sie darauf, ob dort Schritt-für-Schritt-Anleitungen, Screenshots oder kurze Erklärungen zur sicheren Nutzung angeboten werden.",
+    "answers": [
+      { "value": "yes", "label": "Ja", "points": 3 },
+      { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+      { "value": "no", "label": "Nein", "points": 0 }
+    ]
+  },
+  {
+    "id": "L1-10",
+    "text": "Zeigt das Tool den Namen oder Hersteller klar an?",
+    "description": "Worum geht es? Hier geht es darum, ob Sie klar erkennen, wer das Tool herstellt oder anbietet. Wo finde ich das? Suchen Sie auf der Website oder im Programm nach Angaben wie Firmenname, Logo, Impressum, „Über uns“ oder Kontaktadresse. Formulierungen wie „powered by …“ oder ein fehlendes Impressum können ein Hinweis darauf sein, dass die Herkunft nicht klar ist.",
+    "answers": [
+      { "value": "yes", "label": "Ja", "points": 3 },
+      { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+      { "value": "no", "label": "Nein", "points": 0 }
+    ]
+  },
+  {
+    "id": "L1-11",
+    "text": "Ist das Tool kostenlos oder gibt es eine Testversion ohne Kreditkarte?",
+    "description": "Worum geht es? Diese Frage schaut auf Kosten und mögliche Hürden beim Einstieg, zum Beispiel Kreditkartenpflicht. Wo finde ich das? Prüfen Sie die Preisseite, AGB oder FAQ nach Begriffen wie „kostenlos“, „Free Trial“, „Testversion ohne Kreditkarte“ oder „monatliche Kosten“. Achten Sie auch auf Hinweise zu automatischen Verlängerungen oder versteckten Gebühren nach der Testphase.",
+    "answers": [
+      { "value": "yes", "label": "Ja", "points": 3 },
+      { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+      { "value": "no", "label": "Nein", "points": 0 }
+    ]
+  },
+  {
+    "id": "L1-12",
+    "text": "Wird das Tool regelmässig aktualisiert und/oder weiterentwickelt?",
+    "description": "Worum geht es? Es wird geprüft, ob das Tool aktiv gepflegt und aktualisiert wird, was wichtig für Sicherheit und Fehlerbehebung ist. Wo finde ich das? Schauen Sie nach Changelogs, Versionshinweisen, „Release Notes“ oder Datumsangaben zu Updates auf der Website oder im App-Store. Formulierungen wie „letztes Update vor mehreren Jahren“ können ein Hinweis auf fehlende Wartung sein.",
+    "answers": [
+      { "value": "yes", "label": "Ja", "points": 3 },
+      { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+      { "value": "no", "label": "Nein", "points": 0 }
+    ]
+  },
+  {
+    "id": "L1-13",
+    "text": "Können Sie Ihre Daten oder Ihr Konto jederzeit löschen?",
+    "description": "Worum geht es? Diese Frage bewertet, ob Sie Ihre Daten oder Ihr Konto wieder löschen können und damit Kontrolle über Ihre Informationen behalten. Wo finde ich das? Suchen Sie in den Kontoeinstellungen oder in der Datenschutzerklärung nach Begriffen wie „Konto löschen“, „Daten löschen“, „Recht auf Löschung“ oder „Account removal“. Achten Sie darauf, ob der Ablauf klar beschrieben ist oder ob Löschung nur auf Anfrage möglich ist.",
+    "answers": [
+      { "value": "yes", "label": "Ja", "points": 3 },
+      { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+      { "value": "no", "label": "Nein", "points": 0 }
+    ]
+  },
+  {
+    "id": "L1-14",
+    "text": "Ist klar ersichtlich, wo Ihre Daten gespeichert werden (Land oder Server)?",
+    "description": "Worum geht es? Es soll sichtbar werden, ob klar ist, in welchem Land und auf welchen Servern Ihre Daten gespeichert werden. Wo finde ich das? Prüfen Sie Datenschutz- oder Sicherheitsseiten nach Formulierungen wie „Datenstandort“, „Rechenzentrum in …“, „EU/EWR“, „Schweiz“ oder konkreten Cloud-Anbietern. Allgemeine Aussagen wie „irgendwo in der Cloud“ ohne Details sind eher unklar.",
+    "answers": [
+      { "value": "yes", "label": "Ja", "points": 3 },
+      { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+      { "value": "no", "label": "Nein", "points": 0 }
+    ]
+  },
+  {
+    "id": "L1-15",
+    "text": "Gibt es eine Kontaktadresse oder ein Support-Team bei Problemen?",
+    "description": "Worum geht es? Diese Frage misst, ob Sie bei Problemen jemanden erreichen können. Wo finde ich das? Suchen Sie auf der Website nach „Kontakt“, „Support“, „Ticket“, „E-Mail-Adresse“ oder „Support-Portal“. Achten Sie darauf, ob nur ein anonymes Formular oder auch konkrete Kontaktangaben (z. B. E-Mail, Chat, Telefonnummer) vorhanden sind.",
+    "answers": [
+      { "value": "yes", "label": "Ja", "points": 3 },
+      { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+      { "value": "no", "label": "Nein", "points": 0 }
+    ]
+  },
+  {
+    "id": "L1-16",
+    "text": "Muss ich ein Benutzerkonto erstellen, um das Tool nutzen zu können?",
+    "description": "Worum geht es? Es wird geprüft, ob ein Benutzerkonto zwingend erforderlich ist, um das Tool nutzen zu können. Wo finde ich das? Schauen Sie auf der Startseite oder in der Registrierung nach Hinweisen wie „Registrierung erforderlich“, „Konto erstellen“, „Sign-in“ oder „ohne Anmeldung testen“. Ein optionales Konto kann praktisch sein, ein Pflichtkonto bedeutet aber zusätzliche Datenweitergabe an den Anbieter.",
+    "answers": [
+      { "value": "yes", "label": "Ja", "points": 3 },
+      { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+      { "value": "no", "label": "Nein", "points": 0 }
+    ]
+  },
+  {
+    "id": "L1-17",
+    "text": "Ist klar erkennbar, wann eine Datei verschlüsselt und wann sie unverschlüsselt ist?",
+    "description": "Worum geht es? Es wird geprüft, ob Sie deutlich sehen können, ob eine Datei aktuell geschützt ist oder nicht. Wo finde ich das? Achten Sie im Tool auf Symbole (z. B. Schloss-Icon), Statusanzeigen wie „verschlüsselt“ / „entschlüsselt“ oder farbige Markierungen in der Dateiliste. Wenn Sie nicht sicher erkennen können, ob der Schutz aktiv ist, kann es leicht zu Fehlbedienungen kommen.",
+    "answers": [
+      { "value": "yes", "label": "Ja", "points": 3 },
+      { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+      { "value": "no", "label": "Nein", "points": 0 }
+    ]
+  },
+  {
+    "id": "L1-18",
+    "text": "Erklärt das Tool in einfachen Worten, was bei der Verschlüsselung passiert?",
+    "description": "Worum geht es? Es wird geprüft, ob das Tool den technischen Vorgang so erklärt, dass Einsteiger ihn nachvollziehen können. Wo finde ich das? Suchen Sie in der Hilfe, auf der Startseite oder in Info‑Texten nach kurzen Erklärungen wie „Ihre Datei wird in einen geschützten Datentresor umgewandelt“ statt nur Fachbegriffen wie „AES‑256“. Gute Erklärungen helfen, Vertrauen in das Tool aufzubauen.",
+    "answers": [
+      { "value": "yes", "label": "Ja", "points": 3 },
+      { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+      { "value": "no", "label": "Nein", "points": 0 }
+    ]
+  },
+  {
+    "id": "L1-19",
+    "text": "Gibt das Tool eine klare Rückmeldung, wenn eine Verschlüsselung erfolgreich war?",
+    "description": "Worum geht es? Es wird geprüft, ob Sie eindeutig sehen, ob der Verschlüsselungsvorgang funktioniert hat. Wo finde ich das? Achten Sie nach dem Starten der Verschlüsselung auf Meldungen wie „Verschlüsselung erfolgreich abgeschlossen“, Häkchen‑Symbole oder grün markierte Statuszeilen. Nur eine kurze Fortschrittsanzeige ohne klare Erfolgsmeldung kann leicht übersehen werden.",
+    "answers": [
+      { "value": "yes", "label": "Ja", "points": 3 },
+      { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+      { "value": "no", "label": "Nein", "points": 0 }
+    ]
+  },
+  {
+    "id": "L1-20",
+    "text": "Ist das Tool auch ohne Vorkenntnisse einfach zu bedienen (z. B. wenige Klicks)?",
+    "description": "Worum geht es? Es wird geprüft, ob Einsteiger eine Datei mit wenigen, gut geführten Schritten verschlüsseln können. Wo finde ich das? Probieren Sie einen typischen Ablauf aus: Datei auswählen, Verschlüsselung starten, Passwort setzen. Wenn Sie dabei viele versteckte Optionen, unklare Fachbegriffe oder komplizierte Menüs sehen, ist das Tool für Anfänger eher ungeeignet.",
+    "answers": [
+      { "value": "yes", "label": "Ja", "points": 3 },
+      { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+      { "value": "no", "label": "Nein", "points": 0 }
+    ]
+  },
+  {
+    "id": "L1-21",
+    "text": "Warnt das Tool verständlich, wenn ein unsicheres Passwort verwendet wird?",
+    "description": "Worum geht es? Es wird geprüft, ob Sie deutlich gewarnt werden, wenn das gewählte Passwort zu schwach ist. Wo finde ich das? Achten Sie beim Eingeben des Passworts auf Hinweise wie „Passwort zu kurz“, „zu einfach“ oder farbige Balken zur Passwortstärke. Idealerweise macht das Tool konkrete Vorschläge, wie Sie das Passwort verbessern können.",
+    "answers": [
+      { "value": "yes", "label": "Ja", "points": 3 },
+      { "value": "dont_know", "label": "Teilweise / Unsicher", "points": 1.5 },
+      { "value": "no", "label": "Nein", "points": 0 }
+    ]
+  }
+]

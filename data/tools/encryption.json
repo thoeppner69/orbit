@@ -1,0 +1,142 @@
+[
+  {
+    "id": "vera-crypt",
+    "name": "VeraCrypt",
+    "description": "Open-Source-Tool für Container- und Full-Disk-Verschlüsselung mit hohem Konfigurationsgrad.",
+    "links": {
+      "website": "https://www.veracrypt.fr/"
+    },
+    "meta": {
+      "recommendedLevels": [2, 3],
+      "minScore": 2.0,
+      "needsAdmin": true,
+      "uiComplexity": 3,
+      "strengths": [
+        "Unterstützt starke Algorithmen und flexible Container-Konfiguration.",
+        "Bietet detaillierte Steuerung über Volumes, Schlüssel und Passphrasen."
+      ],
+      "limitations": [
+        "Erfordert Verständnis für Volumes, Schlüssel und Passphrasen.",
+        "Rollout und Betrieb ohne zentrale Verwaltung können aufwändig sein."
+      ],
+      "fitNotes": "Gemäss Ihren Angaben wurden bei Fragen zu Schlüsselverwaltung, Backup und Recovery mehrere Übereinstimmungen festgestellt (z. B. L2-05, L2-15, L2-30). Bitte prüfen Sie diese Aspekte in Ihrer Umgebung genauer.",
+      "sensitiveIf": [
+        {
+          "questionId": "L1-09",
+          "value": "no",
+          "note": "Zu Frage L1-09 wurde kein hilfreiches Anleitungsmaterial bestätigt. Bitte berücksichtigen Sie den zusätzlichen Schulungsaufwand."
+        },
+        {
+          "questionId": "L2-09",
+          "value": "no",
+          "note": "Zu Frage L2-09 wurde eine eingeschränkte GUI-Bedienbarkeit angegeben. Prüfen Sie, ob Kommandozeilen-Bedienung für Ihr Team praktikabel ist."
+        }
+      ]
+    }
+  },
+  {
+    "id": "bitlocker",
+    "name": "BitLocker",
+    "description": "In Windows integrierte Laufwerksverschlüsselung für komplette System- und Datenlaufwerke.",
+    "links": {
+      "website": "https://learn.microsoft.com/windows/security/bitlocker/"
+    },
+    "meta": {
+      "recommendedLevels": [1, 2],
+      "minScore": 1.5,
+      "needsAdmin": true,
+      "uiComplexity": 2,
+      "strengths": [
+        "Nahtlose Integration in Windows mit Aktivierung über GUI oder Gruppenrichtlinien.",
+        "Unterstützt zentrale Verwaltung in typischen Unternehmensumgebungen."
+      ],
+      "limitations": [
+        "Stark an das Windows-Ökosystem gebunden.",
+        "Schlüsselwiederherstellung und Verwaltung erfordern klare organisatorische Regelungen."
+      ],
+      "fitNotes": "Gemäss Ihren Antworten wurden mehrere Übereinstimmungen zu Windows-Umgebung, zentralem Management und Backup festgestellt (z. B. L2-08, L2-15, L2-23). Bitte prüfen Sie diese Punkte mit Ihrer IT- oder Sicherheitsverantwortung.",
+      "sensitiveIf": [
+        {
+          "questionId": "L2-18",
+          "value": "no",
+          "note": "Zu Frage L2-18 wurde keine vorteilhafte Datenschutzgesetzgebung bestätigt. Klären Sie regulatorische Anforderungen und Datenhoheit mit Compliance-Verantwortlichen."
+        },
+        {
+          "questionId": "L1-14",
+          "value": "no",
+          "note": "Zu Frage L1-14 ist der Speicherort der Daten unklar. Dies sollte vor einer Entscheidung genauer geprüft werden."
+        }
+      ]
+    }
+  },
+  {
+    "id": "cryptomator",
+    "name": "Cryptomator",
+    "description": "Clientseitige Open-Source-Verschlüsselung für Dateien in Cloud-Speichern (z. B. OneDrive, Dropbox).",
+    "links": {
+      "website": "https://cryptomator.org/"
+    },
+    "meta": {
+      "recommendedLevels": [1, 2],
+      "minScore": 1.5,
+      "needsAdmin": false,
+      "uiComplexity": 1,
+      "strengths": [
+        "Einfache grafische Oberfläche für die Nutzung mit Cloud-Speichern.",
+        "Open Source mit transparenter Kryptografie und aktiver Community."
+      ],
+      "limitations": [
+        "Fokussiert auf Datei- und Ordner-Verschlüsselung, nicht auf vollständige Systemlaufwerke.",
+        "Einbindung in komplexe Unternehmensumgebungen kann zusätzliche Abklärungen erfordern."
+      ],
+      "fitNotes": "Gemäss Ihren Angaben wurden bei Fragen zur Cloud-Nutzung und Bedienbarkeit Übereinstimmungen festgestellt (z. B. L1-02, L1-03, L1-09). Klären Sie im nächsten Schritt, ob dies mit Ihren Richtlinien zur Cloud-Nutzung vereinbar ist.",
+      "sensitiveIf": [
+        {
+          "questionId": "L1-03",
+          "value": "no",
+          "note": "Zu Frage L1-03 wurde kein gesicherter Offline-Zugriff bestätigt. Prüfen Sie, ob Zugriff ohne Internet für Ihren Anwendungsfall erforderlich ist."
+        },
+        {
+          "questionId": "L2-04",
+          "value": "no",
+          "note": "Zu Frage L2-04 ist der Ort der Datenverarbeitung überwiegend extern oder unklar. Eine Risikoabschätzung ist empfehlenswert."
+        }
+      ]
+    }
+  },
+  {
+    "id": "age-cli",
+    "name": "age (CLI)",
+    "description": "Modernes, schlankes Kommandozeilen-Tool für Dateiverschlüsselung mit fokussierter Schlüsselverwaltung.",
+    "links": {
+      "website": "https://age-encryption.org/"
+    },
+    "meta": {
+      "recommendedLevels": [3],
+      "minScore": 2.3,
+      "needsAdmin": false,
+      "uiComplexity": 3,
+      "strengths": [
+        "Nutzt moderne Kryptografie (z. B. X25519) bei kompakter Implementierung.",
+        "Lässt sich gut in automatisierte Workflows und DevOps-Pipelines integrieren."
+      ],
+      "limitations": [
+        "Reines Kommandozeilen-Tool, setzt CLI-Erfahrung voraus.",
+        "Erfordert definierte Prozesse für Verwaltung und Verteilung von Schlüsseln."
+      ],
+      "fitNotes": "Gemäss Ihren Angaben wurden bei Fragen zu Schnittstellen, Automatisierung und kryptografischen Details Übereinstimmungen festgestellt (z. B. L2-12, L3-01ff). Bitte nutzen Sie diese Hinweise für eine vertiefte technische Prüfung.",
+      "sensitiveIf": [
+        {
+          "questionId": "L2-09",
+          "value": "no",
+          "note": "Zu Frage L2-09 wurde keine CLI-Erfahrung oder keine GUI-Anforderungserfüllung bestätigt. Bewerten Sie den Unterstützungsbedarf für die Bedienung."
+        },
+        {
+          "questionId": "L3-02",
+          "value": "no",
+          "note": "Zu Frage L3-02 wurden kryptografische Grundlagen nicht bestätigt. Eine vertiefte Evaluation durch Fachpersonen ist sinnvoll."
+        }
+      ]
+    }
+  }
+]
